@@ -1,0 +1,6 @@
+- insert:
+    - id: workspace-lock
+      name: '@local/dsh-workspace-lock'
+      config:
+        autoLockMinutes: 5
+        language: auto

@@ -1,0 +1,11 @@
+node_modules/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/
+# Never commit a user's lock vault
+vault.json
+workspace-lock/

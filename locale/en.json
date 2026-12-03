@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace lock",
+    "description": "Requires a password before the workspace opens, with password change, recovery-code reset, and auto-lock.",
+    "detail": "docs/DETAIL.md"
+  }
+}

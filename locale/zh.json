@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "工作区锁",
+    "description": "打开工作区前需要输入密码，支持修改密码、恢复码重置与自动锁定。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-workspace-lock",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Password lock for the DeepSeek Harness workspace UI: unlock screen, recovery codes, idle auto-lock.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "lock",
+    "password",
+    "privacy"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/i18n.js && node --check lib/overlay.js && node --check lib/vault.js",
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
