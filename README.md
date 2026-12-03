@@ -2,6 +2,8 @@
 
 [English](README.en.md) | 中文
 
+[![check](https://github.com/lanyulanxi/dsh-workspace-lock/actions/workflows/check.yml/badge.svg)](https://github.com/lanyulanxi/dsh-workspace-lock/actions/workflows/check.yml)
+
 给 DeepSeek Harness 的工作区加一道密码锁：**打开工作区前必须输入密码**，锁定期间界面被不透明遮罩覆盖，看不到会话内容。支持修改密码、一次性恢复码重置、自动锁定与立即锁定。
 
 > 适用于 DeepSeek Harness `0.2.2-rc.5`（桌面版与网页版），在 Windows 上开发与验证。

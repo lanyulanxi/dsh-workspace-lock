@@ -2,6 +2,8 @@
 
 English | [中文](README.md)
 
+[![check](https://github.com/lanyulanxi/dsh-workspace-lock/actions/workflows/check.yml/badge.svg)](https://github.com/lanyulanxi/dsh-workspace-lock/actions/workflows/check.yml)
+
 A password lock for the DeepSeek Harness workspace: **you must enter a password before the workspace opens**, and while locked an opaque overlay covers the UI so no session content is visible. Includes password change, one-time recovery codes, idle auto-lock, and a "lock now" action.
 
 > Built for DeepSeek Harness `0.2.2-rc.5` (Desktop and Web), developed and verified on Windows.
